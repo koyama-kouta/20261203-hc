@@ -1,0 +1,301 @@
+@charset "UTF-8";
+ *{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #222;
+  background-color: #fff;
+}
+
+header {
+  background-color: #eaf6f0;
+  border-top: 6px solid #009944;
+  padding: 0 0 60px;
+  text-align: center;
+  width: 100%;
+}
+
+.logo {
+  background-color: #fff;
+  color: #009944;
+  border-bottom: 3px solid #0071B9;
+  padding: 20px 0;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 80px;
+}
+
+.copy {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.copy h1 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #006633;
+  margin-bottom: 32px;
+  line-height: 1.4;
+}
+
+.copy p {
+  font-size: 16px;
+  color: #222;
+  line-height: 1.75;
+  margin-bottom: 5px;
+}
+
+section {
+  max-width: 1200px;
+  margin: 150px auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-label {
+  font-size: 18px;
+  color: #009944;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #111;
+}
+
+.btn-detail {
+  border: 2px solid #009944;
+  background-color: #fff;
+  color: #009944;
+  display: block;
+  width: 180px;
+  height: 50px;
+  margin: 40px auto 0;
+  padding: 0 40px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-detail:hover {
+  background-color: #009944;
+  color: #fff;
+}
+
+.reason-cards {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+.card-reason {
+  background: url("https://www.family.co.jp/content/dam/family/goods_images/famimaru/250213_famimaru_KV_945x550.jpg") center top / cover no-repeat;
+  border-top: 5px solid #009944;
+  width: 380px;
+  min-height: 280px;
+  padding: 20px 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.card-reason-number {
+  font-size: 60px;
+  font-weight: bold;
+  color: #009944;
+}
+
+.card-reason-label {
+  font-size: 12px;
+  color: #0071B9;
+}
+
+.card-reason-text {
+  font-size: 18px;
+  color: #111;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.func-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px 30px;
+  margin-bottom: 40px;
+}
+
+.card-func {
+  background: #f4f9fc;
+  border-left: 4px solid #0071B9;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.card-func.large {
+  width: 565px;
+  padding: 30px 40px;
+}
+
+.card-func.small {
+  width: 366px;
+  padding: 40px;
+}
+
+.card-func-icon {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.card-func.small .card-func-icon {
+  width: 100px;
+  height: 100px;
+}
+
+.card-func-text {
+  flex: 1;
+}
+
+.card-func-text h3 {
+  font-size: 20px;
+  color: #0071B9;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.card-func-text p {
+  font-size: 16px;
+  color: #222;
+  line-height: 1.75;
+}
+
+.logo-corp-cards {
+  border: 2px solid #d5ebe0;
+  background-color: #fafdfb;
+  padding: 60px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 0;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.card-logo {
+  width: 156px;
+  height: 60px;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.recruit-cards {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+.card-recruit {
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.card-recruit-img {
+  height: 200px;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.card-recruit-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.card-recruit-title {
+  font-size: 20px;
+  color: #0071B9;
+  font-weight: bold;
+  line-height: 1.4;
+  height: 62px;
+  display: flex;
+  align-items: center;
+}
+
+.card-recruit-company {
+  font-size: 16px;
+  color: #009944;
+  font-weight: bold;
+  height: 28px;
+  display: flex;
+  align-items: center;
+}
+
+.card-recruit-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 0;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.card-recruit-info dt {
+  width: 6em;
+  font-weight: normal;
+  color: #555;
+}
+
+.card-recruit-info dd {
+  width: calc(100% - 6em);
+  font-weight: bold;
+  color: #111;
+}
+
+footer {
+  background-color: #0071B9;
+  border-top: 5px solid #009944;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  vertical-align: bottom;
+}
